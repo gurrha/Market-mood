@@ -14,9 +14,9 @@ Appen är fristående och har ingen koppling till CNN. Den hämtar inte CNN:s da
 ## Kom igång (cirka 10 minuter)
 
 1. Skapa ett gratis konto på github.com om du inte har ett.
-2. Skapa ett nytt **publikt** repository med namnet `market-mood` och ladda upp alla filer från zip-filen (dra och släpp, inklusive mappen `.github`).
+2. Skapa ett nytt **publikt** repository med namnet `fear-and-greed` och ladda upp alla filer från zip-filen (dra och släpp, inklusive mappen `.github`).
 3. Gå till **Settings → Pages** och välj *Source: GitHub Actions*.
-4. Gå till **Actions → Daily data update → Run workflow**. Efter några minuter ligger appen på `https://<ditt-användarnamn>.github.io/market-mood/`.
+4. Gå till **Actions → Daily data update → Run workflow**. Efter några minuter ligger appen på `https://<ditt-användarnamn>.github.io/fear-and-greed/`.
 5. Öppna adressen i Safari på iPhonen, tryck på **Dela → Lägg till på hemskärmen**.
 
 Därefter uppdateras datan automatiskt varje vardag (efter nordisk och amerikansk stängning). Varje söndag kör revisionen och lägger en rapport som *issue* i repot. Vill du ha den på mejl slår du på *Watch* för repot.
